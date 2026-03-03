@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Photo Detector",
+  "description": "AI-powered photo detection and analysis using Gemini."
+}
